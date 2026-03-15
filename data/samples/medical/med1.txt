@@ -1,0 +1,1 @@
+Patient ID: 12345. Diagnosis: Hypertension. Medication: Lisinopril.

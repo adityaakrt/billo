@@ -1,0 +1,12 @@
+__pycache__/
+*.py[cod]
+*.class
+.env
+.venv
+env/
+venv/
+ENV/
+sql_app.db
+backend/temp_*
+frontend/node_modules/
+frontend/dist/
